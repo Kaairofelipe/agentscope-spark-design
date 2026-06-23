@@ -87,7 +87,7 @@
     "react-transition-group": "^4.4.5",
     "use-context-selector": "^2.0.0",
     "use-stick-to-bottom": "^1.1.1",
-    "uuid": "^11.0.5",
+    "uuid": "^14.0.0",
     "xstate": "^5.19.4",
     "zustand": "^5.0.3"
   },
@@ -106,7 +106,7 @@
     "@umijs/plugins": "^4.4.11",
     "antd": "^5.18.0",
     "dumi": "^2.4.13",
-    "esbuild": "^0.19.12",
+    "esbuild": "^0.28.1",
     "eslint": "^8.23.0",
     "father": "^4.1.0",
     "husky": "^8.0.1",
